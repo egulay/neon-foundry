@@ -101,10 +101,10 @@ Omarchy takes the boot splash's and the login screen's colours from
 background with its foreground and accent.
 
 Since 4.6 Omarchy draws its own logo there and no longer reads one from a
-theme. The lattice in `unlock.png` goes back above the password field
-through `tools/login-logo.sh` in
+theme. The lattice in `unlock.png` goes back above the password field, and
+onto the shutdown screen, through `tools/login-logo.sh` in
 [neon-foundry-tools](https://github.com/egulay/neon-foundry-tools), which
-`install.sh` runs. It is drawn at its own size and never recoloured.
+`install.sh` runs. It is drawn at half its size and never recoloured.
 
 | File | What it is |
 |------|-----------|
